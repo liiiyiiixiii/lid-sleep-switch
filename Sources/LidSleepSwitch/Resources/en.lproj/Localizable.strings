@@ -1,0 +1,23 @@
+/* Lid Sleep Switch — English copy (also the fallback used by the app). */
+"app.name" = "Lid Sleep Switch";
+"window.title.default" = "Lid Sleep Switch — Sleep on lid close";
+"window.title.awake" = "Lid Sleep Switch — Stay awake with lid closed";
+"mode.default.title" = "Sleep on lid close";
+"mode.default.caption" = "Default mode. Closing the lid puts this Mac to sleep to save power.";
+"mode.awake.title" = "Stay awake with lid closed";
+"mode.awake.caption" = "The Mac keeps running with the lid closed — downloads, proxies and remote sessions stay connected.";
+"switch.label" = "Sleep on lid close (default)";
+"hint.authorization" = "Touch ID or your login password is required to switch.";
+"status.waiting" = "Waiting for system authorization…";
+"status.cancelled" = "Authorization canceled — nothing changed.";
+"status.switched.default" = "Switched to sleep on lid close (default).";
+"status.switched.awake" = "Switched to stay awake with lid closed.";
+"error.readFailed.title" = "Can't read power settings";
+"error.readFailed.body" = "Reading `pmset -g` failed. Reopen the app, or check the setting in Terminal.";
+"button.close" = "Close";
+"accessibility.switch" = "Sleep on lid close";
+"menu.about" = "About Lid Sleep Switch";
+"menu.hide" = "Hide Lid Sleep Switch";
+"menu.quit" = "Quit Lid Sleep Switch";
+"menu.window" = "Window";
+"menu.close" = "Close";

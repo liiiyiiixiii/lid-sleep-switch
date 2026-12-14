@@ -1,0 +1,106 @@
+name: Bug report
+description: Report a problem with Lid Sleep Switch so we can fix it.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please search the existing
+        issues first, and fill in as much of this form as you can.
+
+        > **Security issues:** please do not report vulnerabilities here.
+        > Follow the security policy in `SECURITY.md` and report them privately
+        > through GitHub Security Advisories.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checklist
+      options:
+        - label: I have searched the existing issues and this bug has not been reported yet.
+          required: true
+        - label: I am using the latest release of Lid Sleep Switch.
+          required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: When I toggle the switch, ...
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce the behavior?
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual behavior
+      description: What actually happened? Include any error message or dialog text.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Output of `--version` on the built binary, or the release/DMG name.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: "Found under the Apple menu > About This Mac (for example, 15.6)."
+      placeholder: "15.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: Mac architecture
+      options:
+        - Apple silicon
+        - Intel
+    validations:
+      required: true
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: How is the app installed?
+      options:
+        - DMG from a GitHub release
+        - Built from source (`make app` / `make install`)
+        - Other (explain in Additional context)
+    validations:
+      required: true
+  - type: textarea
+    id: sleep-state
+    attributes:
+      label: Power-management state (optional)
+      description: "Output of `pmset -g | grep SleepDisabled`, if the issue involves the switch state."
+      render: shell
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add any other context, screenshots, or logs about the problem. For UI issues, screenshots are very helpful.
+    validations:
+      required: false

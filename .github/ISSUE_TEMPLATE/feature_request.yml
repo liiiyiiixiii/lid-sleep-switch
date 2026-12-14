@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest an idea or improvement for Lid Sleep Switch.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Please describe the problem you
+        want to solve, not only the solution.
+
+        > **Security issues:** please do not report vulnerabilities here.
+        > Follow the security policy in `SECURITY.md` and report them privately
+        > through GitHub Security Advisories.
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight checklist
+      options:
+        - label: I have searched the existing issues and feature requests.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Is your feature request related to a problem?
+      description: A clear and concise description of the problem or limitation.
+      placeholder: I find it inconvenient when ...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Describe the solution you would like
+      description: What should Lid Sleep Switch do? How should it behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Describe alternatives you have considered
+      description: Any alternative solutions or workarounds you have considered.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the project does this request relate to?
+      multiple: true
+      options:
+        - User interface
+        - Command-line interface
+        - Localization
+        - Build, packaging, or installation
+        - Documentation
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add any other context, mockups, or screenshots.
+    validations:
+      required: false
