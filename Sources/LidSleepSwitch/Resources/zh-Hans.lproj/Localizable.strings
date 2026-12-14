@@ -1,0 +1,23 @@
+/* 合盖休眠开关 — 简体中文文案 */
+"app.name" = "合盖休眠开关";
+"window.title.default" = "合盖休眠开关 — 合盖自动休眠";
+"window.title.awake" = "合盖休眠开关 — 合盖不休眠";
+"mode.default.title" = "合盖自动休眠";
+"mode.default.caption" = "默认模式:合盖后进入睡眠,省电,保护电池。";
+"mode.awake.title" = "合盖不休眠";
+"mode.awake.caption" = "合盖后继续运行:下载、代理、远程会话都不会中断。";
+"switch.label" = "合盖自动休眠(默认)";
+"hint.authorization" = "切换时需要 Touch ID 或登录密码确认。";
+"status.waiting" = "等待系统授权,请用 Touch ID 或密码确认…";
+"status.cancelled" = "已取消授权,没有做任何修改。";
+"status.switched.default" = "已切换:合盖自动休眠(默认)。";
+"status.switched.awake" = "已切换:合盖不休眠(后台保持运行)。";
+"error.readFailed.title" = "无法读取电源状态";
+"error.readFailed.body" = "读取 pmset 设置失败,请重新打开 App,或在终端检查该设置。";
+"button.close" = "关闭";
+"accessibility.switch" = "合盖自动休眠";
+"menu.about" = "关于合盖休眠开关";
+"menu.hide" = "隐藏合盖休眠开关";
+"menu.quit" = "退出合盖休眠开关";
+"menu.window" = "窗口";
+"menu.close" = "关闭";

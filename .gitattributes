@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.icns binary
+*.png binary
+*.jpg binary
+*.dmg binary
+*.zip binary
+
+# Keep generated Xcode project detection quiet if someone opens the package.
+Package.swift linguist-language=Swift

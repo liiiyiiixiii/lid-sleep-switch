@@ -1,0 +1,14 @@
+# Build and packaging output
+.build/
+dist/
+.swiftpm/
+*.dSYM/
+*.dmg
+
+# macOS
+.DS_Store
+._*
+
+# Xcode
+*.xcodeproj
+xcuserdata/
