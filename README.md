@@ -82,6 +82,12 @@ Touch ID. The window *is* the app: `Esc` or `⌘W` closes it.
 
 ![The panel showing "Stay awake with lid closed"](docs/images/panel-en-awake-dark.png)
 
+It follows the system language and appearance:
+
+<p align="center">
+  <img src="docs/images/panel-en-light.png" width="420" alt="The same panel in light appearance">
+</p>
+
 ### Command line
 
 The bundle ships a small read-only CLI, handy for scripts and diagnostics:

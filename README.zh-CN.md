@@ -77,6 +77,12 @@ make dmg          # 可选:生成 dist/LidSleepSwitch-<版本>.dmg 和 SHA-256
 
 ![面板显示「合盖不休眠」](docs/images/panel-zh-awake-dark.png)
 
+界面跟随系统语言与深浅色外观:
+
+<p align="center">
+  <img src="docs/images/panel-zh-light.png" width="420" alt="浅色外观下的同一个面板">
+</p>
+
 ### 命令行
 
 App bundle 里带了一个只读 CLI,方便写脚本和排查问题:
